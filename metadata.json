@@ -1,0 +1,6 @@
+{
+  "name": "Control de Mantenimiento MYG",
+  "description": "Sistema integral de control de mantenimiento vehicular, gestión por placas, alertas semafóricas, consumo de combustible, hojas de campo con firmas y generación de reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
